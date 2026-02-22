@@ -3,8 +3,9 @@
 class ForecastService
   Response = Struct.new(:response, :success?, :errors, keyword_init: true)
 
-  def initialize(term)
+  def initialize(term, timezone)
     @term = term
+    @timezone = timezone
   end
 
   def perform
@@ -20,7 +21,7 @@ class ForecastService
 
   private
 
-  attr_reader :term, :coordinates, :forcast_data
+  attr_reader :term, :coordinates, :forcast_data, :timezone
 
   def fetch_coordinates(term)
     @coordinates =
@@ -31,7 +32,7 @@ class ForecastService
   end
 
   def fetch_forecast_data
-    @forcast_data = OpenMeteo::Client.forecast(**coordinates)
+    @forcast_data = OpenMeteo::Client.forecast(timezone, **coordinates)
   end
 
   def build_response
@@ -45,6 +46,6 @@ class ForecastService
   end
 
   class << self
-    def perform(term) = new(term).perform
+    def perform(term, timezone) = new(term, timezone).perform
   end
 end

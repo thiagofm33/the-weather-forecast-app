@@ -3,7 +3,8 @@ class ForecastController < ApplicationController
 
   def index
     term = params.require(:term)
-    response = ForecastService.perform(term).response
+    timezone = params.require(:timezone)
+    response = ForecastService.perform(term, timezone).response
 
     render json: response
   end

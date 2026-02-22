@@ -2,7 +2,7 @@
 
 module OpenMeteo
   class Client < OpenMeteo::Base
-    BASE_URL='https://api.open-meteo.com/v1/forecast'
+    BASE_URL="https://api.open-meteo.com/v1/forecast"
 
     class << self
       # @param latitude [Numeric]
@@ -13,11 +13,13 @@ module OpenMeteo
       # @example Basic usage
       #   OpenMeteo::Client.forecast(latitude: 52.52, longitude: 13.41)
       #   # => The forecast data.
-      def forecast(latitude:, longitude:)
+      def forecast(timezone, latitude:, longitude:)
         get({
           latitude:,
           longitude:,
-          hourly: 'temperature_2m',
+          timezone:,
+          timeformat: "unixtime",
+          hourly: "temperature_2m",
           forecast_days: 1
         })
       end
