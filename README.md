@@ -24,4 +24,6 @@
 - [ ] Configure `docker compose`;
 - [ ] Ajust existing tests;
 - [ ] Write missing tests;
-- [ ] Submit the search form when the users presses "enter".
+- [ ] Highlight the boxes with the min and the max temperature values;
+- [ ] Submit the search form when the users presses "enter";
+- [ ] Add more details to the `.md` files;
