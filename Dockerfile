@@ -11,7 +11,8 @@ RUN apt-get update -qq && \
     git \
     libvips \
     pkg-config \
-    libyaml-dev
+    libyaml-dev \
+    redis-server
 
 # Install Node.js
 ARG NODE_VERSION=24.13.1
@@ -39,10 +40,9 @@ RUN yarn install
 RUN bundle exec bootsnap precompile app/ lib/
 
 ENV RAILS_ENV=development
-
-RUN bundle exec rails tailwindcss:build
+ENV REDIS_URL=redis://127.0.0.1:6379
 
 # Start the server by default, this can be overwritten at runtime
 EXPOSE 3000
 
-CMD ["./bin/dev"]
+ENTRYPOINT ["./bin/docker-entrypoint"]
