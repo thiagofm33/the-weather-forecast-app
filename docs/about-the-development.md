@@ -37,12 +37,3 @@ rails g react:component ForecastSearch
 This is the API from which we fetch the forecast data.
 
 - https://open-meteo.com/en/docs
-
-
-## ToDo
-
-- [x] Service to get the coordinate of a place and fetch its forecast data;
-- [x] Endpoint that will call the service and return the forecast data to the front-end;
-- [ ] Components through which the user will search and see the forecast data;
-- [ ] Cache!;
-- [ ] Adjust the unit tests;
