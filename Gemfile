@@ -26,6 +26,10 @@ gem "kamal", require: false
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", require: false
 
+gem "react_on_rails", "= 16.3"
+gem "shakapacker", "= 9.5"
+gem "tailwindcss-rails", "~> 3.3"
+
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
@@ -40,7 +44,7 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   # RSpec for Rails 7+
-  gem 'rspec-rails', '~> 8.0.0'
+  gem "rspec-rails", "~> 8.0.0"
 end
 
 group :development do
@@ -53,7 +57,3 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-
-gem "react_on_rails", "= 16.3"
-
-gem "shakapacker", "= 9.5"
