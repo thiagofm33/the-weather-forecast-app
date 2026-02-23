@@ -8,3 +8,10 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+@import './loader.css';
+
+body {
+  background-color: #f3f4f6;
+}
+
