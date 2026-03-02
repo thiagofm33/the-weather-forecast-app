@@ -28,7 +28,7 @@ gem "thruster", require: false
 
 gem "react_on_rails", "= 16.3"
 gem "shakapacker", "= 9.5"
-gem "tailwindcss-rails", "~> 3.3"
+gem "tailwindcss-rails", "~> 4.4"
 
 gem "redis"
 
