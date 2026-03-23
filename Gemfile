@@ -27,7 +27,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 gem "react_on_rails", "= 16.3"
-gem "shakapacker", "= 9.5"
+gem "shakapacker", "9.7.0"
 gem "tailwindcss-rails", "~> 3.3"
 
 gem "redis"
