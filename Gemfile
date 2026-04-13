@@ -26,7 +26,7 @@ gem "kamal", require: false
 # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "thruster", require: false
 
-gem "react_on_rails", "= 16.3"
+gem "react_on_rails", "16.6.0"
 gem "shakapacker", "= 9.5"
 gem "tailwindcss-rails", "~> 3.3"
 
